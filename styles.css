@@ -1,2 +1,7 @@
 
 /* Your CSS Code here. */
+p{
+	color: white;
+	margin-left:32px;
+	padding-block:10px;
+}
